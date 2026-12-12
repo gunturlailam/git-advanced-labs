@@ -5,7 +5,7 @@ function App() {
     <>
       <Navbar />
       <main style={{ padding: "1rem" }}>
-        <h1>Halo, ini fitur baru dari branch!</h1>
+        <h1>Dashboard Aplikasi React</h1>
       </main>
     </>
   );
