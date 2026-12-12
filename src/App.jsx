@@ -1,3 +1,4 @@
+
 import Navbar from "./components/Navbar";
 
 function App() {
@@ -5,7 +6,7 @@ function App() {
     <>
       <Navbar />
       <main style={{ padding: "1rem" }}>
-        <h1>Halo, ini fitur baru dari branch!</h1>
+        <h1>Selamat Datang di Portal Utama</h1>
       </main>
     </>
   );
